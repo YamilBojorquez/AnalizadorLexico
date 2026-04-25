@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="analizadorLexico.VentanaPrincipal">
+  <grid id="27dc6" binding="panelPrincipal" layout-manager="GridLayoutManager" row-count="4" column-count="3" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="1018" height="593"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <scrollpane id="a0ea5">
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false">
+            <preferred-size width="625" height="320"/>
+          </grid>
+        </constraints>
+        <properties>
+          <font size="28"/>
+        </properties>
+        <border type="line" title="Editor de Código (Zona de Entrada)" title-justification="2">
+          <font name="Cascadia Mono" size="22"/>
+        </border>
+        <children>
+          <component id="30f1e" class="javax.swing.JTextArea" binding="areaCodigo">
+            <constraints/>
+            <properties>
+              <font name="Consolas" size="16"/>
+              <text value=""/>
+            </properties>
+          </component>
+        </children>
+      </scrollpane>
+      <component id="bcb13" class="javax.swing.JButton" binding="btnAnalizar">
+        <constraints>
+          <grid row="3" column="2" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Análisis Léxico"/>
+        </properties>
+      </component>
+      <scrollpane id="93f07">
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false">
+            <preferred-size width="400" height="320"/>
+          </grid>
+        </constraints>
+        <properties>
+          <font name="Consolas"/>
+        </properties>
+        <border type="line" title="Zona de Lexemas y Componentes Léxicos" title-justification="2">
+          <font name="Cascadia Mono" size="22"/>
+        </border>
+        <children>
+          <component id="de798" class="javax.swing.JTable" binding="tablaLexemas">
+            <constraints/>
+            <properties>
+              <font name="Consolas" size="14"/>
+              <preferredScrollableViewportSize width="400" height="320"/>
+            </properties>
+          </component>
+        </children>
+      </scrollpane>
+      <scrollpane id="e4923">
+        <constraints>
+          <grid row="2" column="2" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false">
+            <preferred-size width="400" height="320"/>
+          </grid>
+        </constraints>
+        <properties>
+          <font name="Consolas"/>
+        </properties>
+        <border type="line" title="Tabla de Simbolos" title-justification="2">
+          <font name="Cascadia Mono" size="22"/>
+          <title-color color="-13421773"/>
+        </border>
+        <children>
+          <component id="d02c3" class="javax.swing.JTable" binding="tablaSimbolos">
+            <constraints/>
+            <properties>
+              <focusable value="false"/>
+              <font name="Consolas" size="14"/>
+            </properties>
+          </component>
+        </children>
+      </scrollpane>
+      <scrollpane id="dad58">
+        <constraints>
+          <grid row="1" column="2" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false">
+            <preferred-size width="625" height="320"/>
+          </grid>
+        </constraints>
+        <properties/>
+        <border type="line" title="Zona de Errores Léxicos" title-justification="2">
+          <font name="Cascadia Mono" size="22"/>
+        </border>
+        <children>
+          <component id="63350" class="javax.swing.JTextArea" binding="areaErrores">
+            <constraints/>
+            <properties>
+              <editable value="false"/>
+              <font name="Consolas" size="16"/>
+              <text value=""/>
+            </properties>
+          </component>
+        </children>
+      </scrollpane>
+      <component id="34897" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Comic Sans MS" size="36"/>
+          <horizontalAlignment value="0"/>
+          <text value="Análisis Léxico"/>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>
